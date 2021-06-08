@@ -14,4 +14,4 @@ cites_2021_original.csv : Archivo original que se ha servido como entrada.
 
 cites_2021_limpio : Archivo modificado tras la limpieza.
 
-Documentacion.pdf : Documentación de la entrega
+Práctica2-TCD-Miguel&Jose.pdf : Documentación de la entrega
